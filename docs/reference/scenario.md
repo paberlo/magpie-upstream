@@ -254,6 +254,21 @@ Genetic programming parameters:
 - `batch_reset`: whether a new set of instances is drawn from `[search] batch_instances` each new generation
 
 
+### `[search.eda]`
+
+Estimation of distribution (UMDA4GI) parameters:
+
+    pop_size = 20
+    k_max = 2
+    select = valid
+    batch_reset = True
+
+- `pop_size`: population size
+- `k_max`: maximum number of edits of a patch sampled from the distribution
+- `select`: software variants the distribution is learnt from (possible: `valid`, all those that compile and pass the tests ; `improving`, only those that are also better than the original software)
+- `batch_reset`: whether a new set of instances is drawn from `[search] batch_instances` each new generation
+
+
 ### `[search.minify]`
 
 Minifier parameters:

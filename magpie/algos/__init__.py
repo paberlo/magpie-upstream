@@ -18,4 +18,5 @@ from .local_search import (
     TabuSearch,
     WorstImprovement,
 )
+from .umda import UMDA4GI
 from .validation import ValidMinify, ValidSearch, ValidSingle, ValidTest

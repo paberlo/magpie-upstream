@@ -6,6 +6,7 @@ Magpie provides a variety of entry points to support different tasks, from searc
 usage: python3 magpie ((magpie/){bin,scripts}/)TARGET(.py) [ARGS]...
 possible TARGET:
     ablation_analysis	(magpie/bin/ablation_analysis.py)
+    eda             	(magpie/bin/eda.py)
     genetic_programming	(magpie/bin/genetic_programming.py)
     local_search    	(magpie/bin/local_search.py)
     minify_patch    	(magpie/bin/minify_patch.py)
@@ -83,6 +84,21 @@ Examples:
 Arguments:
 - `--scenario SCENARIO`: path to the scenario configuration file (required)
 - `--algo ALGO`: local search strategy to use (optional, default: `GeneticProgrammingUniformConcat`)
+- `--seed SEED`: random seed for reproducibility (optional)
+
+### `eda`
+
+Runs UMDA4GI, an estimation of distribution algorithm: each generation, the probability of every edit is estimated from the valid software variants of the population, and the next population is sampled from that distribution.
+
+Examples:
+
+    python3 magpie eda --scenario examples/triangle-py/_magpie/scenario_slow.txt
+<!-- -->
+    python3 magpie eda --scenario examples/triangle-c/_magpie/scenario_slow.txt
+
+Arguments:
+- `--scenario SCENARIO`: path to the scenario configuration file (required)
+- `--algo ALGO`: estimation of distribution algorithm to use (optional, default: `UMDA4GI`)
 - `--seed SEED`: random seed for reproducibility (optional)
 
 ### `show_patch`

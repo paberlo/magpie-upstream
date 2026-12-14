@@ -12,6 +12,7 @@
 - add support for Gradle test suites
 - add support for read-only ingredient files (`ingredient_files`)
 - add more ENV data (counter, patch under evaluation)
+- add UMDA4GI, an estimation of distribution algorithm (`eda` entry point, `[search.eda]` scenario section)
 
 **Changed**
 

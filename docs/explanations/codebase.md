@@ -23,6 +23,7 @@ You can execute this directory directly with Python, running `python3 magpie` fr
 usage: python3 magpie ((magpie/){bin,scripts}/)TARGET(.py) [ARGS]...
 possible TARGET:
     ablation_analysis	(magpie/bin/ablation_analysis.py)
+    eda             	(magpie/bin/eda.py)
     genetic_programming	(magpie/bin/genetic_programming.py)
     local_search    	(magpie/bin/local_search.py)
     minify_patch    	(magpie/bin/minify_patch.py)
